@@ -1,0 +1,89 @@
+# Git ignore para projetos .NET/Visual Studio
+
+# Arquivos específicos de usuário do Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Diretório de cache do Visual Studio
+.vs/
+
+# Resultados de build
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Bb]uild/
+bld/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Dd]ebug*/
+[Rr]elease*/
+[Tt]est[Rr]esult*/
+[Tt]est[Rr]esults/
+
+# Artefatos temporários de compilação/ligação
+*.cache
+*.ilk
+*.obj
+*.pdb
+*.idb
+*.tlog
+*.lastcodeanalysissucceeded
+*.sbr
+
+# Publicação/saída
+publish/
+out/
+dist/
+artifacts/
+
+# Pacotes NuGet
+packages/
+*.nupkg
+*.snupkg
+!packages/*/build/
+.nuget/
+project.lock.json
+project.fragment.lock.json
+
+# IDEs/Plugins
+.idea/
+.vscode/
+*.code-workspace
+.ReSharper*/
+_ReSharper*/
+resharper-*/
+_TeamCity*/
+NCrunch_*/
+*.ncrunchsolution
+.*crunch*.local.xml
+
+# Análise/relatórios
+stylecop.json
+Reports/
+Report*.xml
+
+# Banco de dados locais (SQL Server)
+*.mdf
+*.ldf
+
+# Logs e temporários
+*.log
+*.svclog
+*.scc
+*.tmp
+*.bak
+*~
+
+# Arquivos do Windows/Mac
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
