@@ -37,12 +37,12 @@
             this.LbBuscaPorNome = new System.Windows.Forms.Label();
             this.LbEstoque = new System.Windows.Forms.Label();
             this.Container_Cadastro = new System.Windows.Forms.Panel();
-            this.textBox5 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
+            this.tbxFornecedor = new System.Windows.Forms.TextBox();
+            this.tbxPreco = new System.Windows.Forms.TextBox();
             this.BtnSalvar = new System.Windows.Forms.Button();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox4 = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.tbxDesc = new System.Windows.Forms.TextBox();
+            this.tbxQtd = new System.Windows.Forms.TextBox();
+            this.tbxCodigo = new System.Windows.Forms.TextBox();
             this.lbQuantidade = new System.Windows.Forms.Label();
             this.lbPreco = new System.Windows.Forms.Label();
             this.lbFornecedor = new System.Windows.Forms.Label();
@@ -138,12 +138,12 @@
             // 
             // Container_Cadastro
             // 
-            this.Container_Cadastro.Controls.Add(this.textBox5);
-            this.Container_Cadastro.Controls.Add(this.textBox3);
+            this.Container_Cadastro.Controls.Add(this.tbxFornecedor);
+            this.Container_Cadastro.Controls.Add(this.tbxPreco);
             this.Container_Cadastro.Controls.Add(this.BtnSalvar);
-            this.Container_Cadastro.Controls.Add(this.textBox2);
-            this.Container_Cadastro.Controls.Add(this.textBox4);
-            this.Container_Cadastro.Controls.Add(this.textBox1);
+            this.Container_Cadastro.Controls.Add(this.tbxDesc);
+            this.Container_Cadastro.Controls.Add(this.tbxQtd);
+            this.Container_Cadastro.Controls.Add(this.tbxCodigo);
             this.Container_Cadastro.Controls.Add(this.lbQuantidade);
             this.Container_Cadastro.Controls.Add(this.lbPreco);
             this.Container_Cadastro.Controls.Add(this.lbFornecedor);
@@ -155,19 +155,19 @@
             this.Container_Cadastro.Size = new System.Drawing.Size(401, 580);
             this.Container_Cadastro.TabIndex = 0;
             // 
-            // textBox5
+            // tbxFornecedor
             // 
-            this.textBox5.Location = new System.Drawing.Point(148, 203);
-            this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(221, 22);
-            this.textBox5.TabIndex = 3;
+            this.tbxFornecedor.Location = new System.Drawing.Point(148, 203);
+            this.tbxFornecedor.Name = "tbxFornecedor";
+            this.tbxFornecedor.Size = new System.Drawing.Size(221, 22);
+            this.tbxFornecedor.TabIndex = 3;
             // 
-            // textBox3
+            // tbxPreco
             // 
-            this.textBox3.Location = new System.Drawing.Point(148, 260);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(98, 22);
-            this.textBox3.TabIndex = 3;
+            this.tbxPreco.Location = new System.Drawing.Point(148, 260);
+            this.tbxPreco.Name = "tbxPreco";
+            this.tbxPreco.Size = new System.Drawing.Size(98, 22);
+            this.tbxPreco.TabIndex = 3;
             // 
             // BtnSalvar
             // 
@@ -179,27 +179,28 @@
             this.BtnSalvar.TabIndex = 3;
             this.BtnSalvar.Text = "Salvar";
             this.BtnSalvar.UseVisualStyleBackColor = true;
+            this.BtnSalvar.Click += new System.EventHandler(this.BtnSalvar_Click);
             // 
-            // textBox2
+            // tbxDesc
             // 
-            this.textBox2.Location = new System.Drawing.Point(148, 146);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(221, 22);
-            this.textBox2.TabIndex = 2;
+            this.tbxDesc.Location = new System.Drawing.Point(148, 146);
+            this.tbxDesc.Name = "tbxDesc";
+            this.tbxDesc.Size = new System.Drawing.Size(221, 22);
+            this.tbxDesc.TabIndex = 2;
             // 
-            // textBox4
+            // tbxQtd
             // 
-            this.textBox4.Location = new System.Drawing.Point(148, 360);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(98, 22);
-            this.textBox4.TabIndex = 1;
+            this.tbxQtd.Location = new System.Drawing.Point(148, 360);
+            this.tbxQtd.Name = "tbxQtd";
+            this.tbxQtd.Size = new System.Drawing.Size(98, 22);
+            this.tbxQtd.TabIndex = 1;
             // 
-            // textBox1
+            // tbxCodigo
             // 
-            this.textBox1.Location = new System.Drawing.Point(148, 309);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(98, 22);
-            this.textBox1.TabIndex = 1;
+            this.tbxCodigo.Location = new System.Drawing.Point(148, 309);
+            this.tbxCodigo.Name = "tbxCodigo";
+            this.tbxCodigo.Size = new System.Drawing.Size(98, 22);
+            this.tbxCodigo.TabIndex = 1;
             // 
             // lbQuantidade
             // 
@@ -295,11 +296,11 @@
         private System.Windows.Forms.Label lbPreco;
         private System.Windows.Forms.Label lbFornecedor;
         private System.Windows.Forms.Label lbDescricao;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox4;
-        private System.Windows.Forms.TextBox textBox5;
+        private System.Windows.Forms.TextBox tbxCodigo;
+        private System.Windows.Forms.TextBox tbxPreco;
+        private System.Windows.Forms.TextBox tbxDesc;
+        private System.Windows.Forms.TextBox tbxQtd;
+        private System.Windows.Forms.TextBox tbxFornecedor;
         private System.Windows.Forms.Button BtnSalvar;
     }
 }
